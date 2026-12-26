@@ -1,9 +1,8 @@
 #include <LiquidCrystal.h>
 
 /*
-Written by: Amirhosein Soleimanian
+Amir Soleimanian
 Date: April, 2022
-For: Mr.Kohres
 About: A game where user have to test their memory by guessing the right color!
 */
 
